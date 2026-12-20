@@ -3,7 +3,7 @@ A visual overhaul of HentaiVerse based on the artwork of Arcedo. Import the styl
 
 _You can download Stylus extension here:_ [Stylus for Chrome](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?pli=1)
 
-_Download the style file:_ [HV_Custom.json](https://github.com/user-attachments/files/36616241/HV_Custom.json)
+_Download the style file:_ https://github.com/AscRK/HentaiVerse-Overhaul-Stylus/blob/main/HV_Custom.json
 
 
 
