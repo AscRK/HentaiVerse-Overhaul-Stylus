@@ -1,4 +1,4 @@
-# Hentai Verse Interface Overhaul
+# HentaiVerse Interface Overhaul
 A visual overhaul of HentaiVerse based on the artwork of Arcedo. Import the stylesheet file using the Stylus browser extension.
 
 _You can download Stylus extension here:_ [Stylus for Chrome](https://chromewebstore.google.com/detail/stylus/clngdbkpkpeebahjckkjfobafhncgmne?pli=1)
