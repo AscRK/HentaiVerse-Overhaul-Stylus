@@ -30,7 +30,7 @@ _It is applied automatically as soon as you import it._
 ## **Instructions**
 
  ### 1. Install the Stylus extension for your browser.
- ### 2. Download [HV_Custom.json](https://github.com/user-attachments/files/36616170/HV_Custom.json)
+ ### 2. Download https://github.com/AscRK/HentaiVerse-Overhaul-Stylus/blob/main/HV_Custom.json
  ### 3. Open the Stylus window and import this file. It will be applied to the site automatically.
  ### 4. If the interface hasn't changed, refresh the HentaiVerse page and check your Stylus settings once more.
 
